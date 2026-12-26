@@ -1,0 +1,390 @@
+/*
+ * Shopper UI — WordPress / WooCommerce notice patterns, theme buttons, no card.
+ * Tokens align with WP admin (core 6.x): link #2271b1, text #1d2327, muted #646970.
+ */
+
+.wcve-notice-top,
+.wcve-notice-inline {
+	display: flex;
+	align-items: flex-start;
+	gap: 8px;
+	margin: 0;
+	padding: 8px 10px;
+	border: 1px solid #dbe3ea;
+	border-left: 3px solid #64748b;
+	border-radius: 7px;
+	background: #f8fafc;
+	box-shadow: none;
+	font-size: 12.5px;
+	line-height: 1.45;
+	color: #334155;
+}
+
+.wcve-notice-top {
+	margin: 0 0 18px;
+	border-left-width: 4px;
+	max-width: none;
+}
+
+.wcve-notice-inline {
+	margin: 0 0 8px;
+	max-width: 40em;
+}
+
+.woocommerce .wcve-notice-inline,
+.woocommerce-page .wcve-notice-inline {
+	max-width: 100%;
+}
+
+.wcve-notice-top.is-ok,
+.wcve-notice-inline.is-ok {
+	border-color: #bbf7d0;
+	border-left-color: #16a34a;
+	background: #f0fdf4;
+	color: #166534;
+}
+
+.wcve-notice-top.is-error,
+.wcve-notice-inline.is-error {
+	border-color: #fecaca;
+	border-left-color: #dc2626;
+	background: #fef2f2;
+	color: #991b1b;
+	font-weight: 600;
+}
+
+.wcve-notice-top.is-info,
+.wcve-notice-inline.is-info {
+	border-color: #bfdbfe;
+	border-left-color: #2563eb;
+	background: #eff6ff;
+	color: #1e40af;
+}
+
+.wcve-notice-icon {
+	flex: 0 0 auto;
+	display: inline-flex;
+	align-items: center;
+	justify-content: center;
+	width: 16px;
+	height: 16px;
+	margin-top: 1px;
+	border-radius: 50%;
+	font-size: 10px;
+	font-style: normal;
+	font-weight: 800;
+	line-height: 1;
+}
+
+.wcve-spinner {
+	display: inline-block;
+	box-sizing: border-box;
+	width: 11px;
+	height: 11px;
+	border: 2px solid currentColor;
+	border-right-color: transparent;
+	border-radius: 50%;
+	animation: wcve-spin 0.75s linear infinite;
+	vertical-align: -1px;
+}
+
+@keyframes wcve-spin {
+	to {
+		transform: rotate(360deg);
+	}
+}
+
+.wcve-notice-top.is-ok .wcve-notice-icon,
+.wcve-notice-inline.is-ok .wcve-notice-icon {
+	background: #dcfce7;
+	color: #15803d;
+}
+
+.wcve-notice-top.is-error .wcve-notice-icon,
+.wcve-notice-inline.is-error .wcve-notice-icon {
+	background: #fee2e2;
+	color: #b91c1c;
+}
+
+.wcve-notice-top.is-info .wcve-notice-icon,
+.wcve-notice-inline.is-info .wcve-notice-icon {
+	background: #dbeafe;
+	color: #1d4ed8;
+}
+
+.wcve-notice-top[hidden],
+.wcve-notice-inline[hidden] {
+	display: none !important;
+}
+
+.wcve-flow {
+	margin: 9px 0 0;
+	padding: 0;
+	border: 0;
+	background: none;
+	box-shadow: none;
+	font: inherit;
+	color: var(--wcve-text, inherit);
+	max-width: 36em;
+}
+
+.woocommerce .wcve-flow,
+.woocommerce-page .wcve-flow {
+	max-width: 100%;
+}
+
+.wcve-actions,
+.wcve-code-row,
+.wcve-resend-row {
+	margin: var(--wcve-gap, 8px) 0 0;
+}
+
+.wcve-change-row:not([hidden]) {
+	display: block;
+	margin: 6px 0 0;
+	font-size: 13px;
+	line-height: 1.4;
+}
+
+.wcve-actions {
+	display: flex;
+	flex-wrap: wrap;
+	gap: var(--wcve-gap, 8px);
+	align-items: center;
+}
+
+.wcve-code-row {
+	display: flex;
+	flex-wrap: nowrap;
+	align-items: stretch;
+	gap: var(--wcve-gap, 8px);
+}
+
+.wcve-code-label {
+	display: block;
+	margin: 0;
+	flex: 0 0 auto;
+	width: auto;
+}
+
+.wcve .wcve-code {
+	box-sizing: border-box;
+	width: 10.5em;
+	max-width: 10.5em;
+	margin: 0;
+	padding: 0.45em 0.55em;
+	font: inherit;
+	font-variant-numeric: tabular-nums;
+	letter-spacing: 0.12em;
+	border-radius: var(--wcve-radius, 5px);
+	border: 1px solid #8c8f94;
+	background: #fff;
+	color: var(--wcve-text, #1d2327);
+	transition: border-color 0.05s ease, box-shadow 0.05s ease;
+}
+
+.wcve .wcve-code:focus {
+	border-color: var(--wcve-link, #2271b1);
+	box-shadow: 0 0 0 1px var(--wcve-link, #2271b1);
+	outline: 2px solid transparent;
+}
+
+.wcve-code-row .button {
+	margin: 0;
+	flex: 0 0 auto;
+	align-self: stretch;
+	min-height: 0;
+	line-height: 1.4;
+	padding: 0.45em 1em;
+}
+
+.wcve .button {
+	font: inherit;
+	border-radius: var(--wcve-radius, 5px);
+}
+
+.wcve-resend-row {
+	display: flex;
+	flex-wrap: wrap;
+	align-items: baseline;
+	gap: 0.25em;
+	margin-top: 6px;
+	font-size: 13px;
+	line-height: 1.4;
+}
+
+.wcve-resend-wait {
+	font: inherit;
+	font-size: 11.5px;
+	font-variant-numeric: tabular-nums;
+	color: #78716c;
+	white-space: nowrap;
+}
+
+.wcve-resend-wait[hidden] {
+	display: none !important;
+}
+
+.wcve-change-row[hidden] {
+	display: none !important;
+}
+
+.wcve-bypass-note {
+	display: flex;
+	align-items: center;
+	gap: 8px;
+	margin: 9px 0 0;
+	padding: 8px 10px;
+	max-width: 36em;
+	border: 1px dashed #c3c4c7;
+	border-radius: var(--wcve-radius, 5px);
+	background: #f6f7f7;
+	color: var(--wcve-muted, #646970);
+	font-size: 12px;
+	line-height: 1.5;
+}
+
+.wcve-bypass-note[hidden] {
+	display: none !important;
+}
+
+.wcve-bypass-note.is-ok {
+	border: 1px solid #bbf7d0;
+	border-left: 3px solid #16a34a;
+	background: #f0fdf4;
+	color: #166534;
+}
+
+.wcve-bypass-note strong {
+	color: var(--wcve-text, #1d2327);
+	font-weight: 600;
+}
+
+.wcve-bypass-note.is-ok strong {
+	color: #166534;
+}
+
+.woocommerce .wcve-bypass-note,
+.woocommerce-page .wcve-bypass-note {
+	max-width: 100%;
+}
+
+input.wcve-email-locked,
+.wcve-email-locked {
+	background-color: #f6f7f7 !important;
+	color: var(--wcve-text, #1d2327);
+	cursor: default;
+}
+
+.woocommerce input.wcve-email-locked,
+.woocommerce-page input.wcve-email-locked {
+	opacity: 1;
+}
+
+/* Resend / Change stay text links — not filled theme buttons. */
+.wcve button.wcve-link:not([disabled]):not([hidden]),
+.wcve-change-row button.wcve-link:not([disabled]):not([hidden]),
+.woocommerce .wcve button.wcve-link:not([disabled]):not([hidden]),
+.woocommerce-page .wcve button.wcve-link:not([disabled]):not([hidden]),
+.login .wcve button.wcve-link:not([disabled]):not([hidden]),
+.login .wcve-change-row button.wcve-link:not([disabled]):not([hidden]),
+.register .wcve button.wcve-link:not([disabled]):not([hidden]),
+.woocommerce-form-register .wcve button.wcve-link:not([disabled]):not([hidden]) {
+	-webkit-appearance: none !important;
+	appearance: none !important;
+	display: inline !important;
+	background: transparent !important;
+	border: 0 !important;
+	box-shadow: none !important;
+	padding: 0 !important;
+	margin: 0 !important;
+	min-height: 0 !important;
+	height: auto !important;
+	width: auto !important;
+	font-size: inherit !important;
+	font-weight: 400 !important;
+	line-height: inherit !important;
+	text-transform: none !important;
+	color: var(--wcve-link, #2271b1) !important;
+	text-decoration: underline !important;
+	text-underline-offset: 0.2em;
+	text-decoration-thickness: 1px;
+	cursor: pointer;
+}
+
+.wcve button.wcve-link[disabled] {
+	opacity: 0.55;
+	cursor: not-allowed;
+	text-decoration: none !important;
+	color: var(--wcve-muted, #646970) !important;
+}
+
+.wcve button.wcve-link:hover:not([disabled]),
+.wcve button.wcve-link:focus:not([disabled]) {
+	text-decoration-thickness: 2px;
+}
+
+.wcve button.wcve-link:focus-visible {
+	outline: 2px solid var(--wcve-link, #2271b1);
+	outline-offset: 2px;
+}
+
+.wcve .screen-reader-text {
+	clip: rect(1px, 1px, 1px, 1px);
+	position: absolute !important;
+	height: 1px;
+	width: 1px;
+	overflow: hidden;
+	word-wrap: normal !important;
+}
+
+.wcve [hidden],
+.wcve button[hidden],
+.wcve .button[hidden],
+.wcve button.wcve-link[hidden],
+.woocommerce .wcve button.wcve-link[hidden],
+.woocommerce-page .wcve button.wcve-link[hidden] {
+	display: none !important;
+}
+
+/* wp-login.php: full-width inputs would push Verify to the next line. */
+.login .wcve-code-label,
+.login form .wcve-code-label {
+	display: block !important;
+	width: auto !important;
+	margin: 0 !important;
+}
+
+.login form .input.wcve-email-locked,
+.login input.wcve-email-locked {
+	margin-bottom: 6px !important;
+}
+
+.login form .wcve input[type="text"],
+.login form .wcve .wcve-code,
+.login input.wcve-code[type="text"] {
+	font-size: 14px !important;
+	line-height: 1.4 !important;
+	width: 10.5em !important;
+	max-width: 10.5em !important;
+	min-height: 0 !important;
+	height: auto !important;
+	margin: 0 !important;
+	padding: 0.45em 0.55em !important;
+	letter-spacing: 0.12em !important;
+}
+
+.login .wcve-code-row .button {
+	min-height: 0 !important;
+	height: auto !important;
+	padding: 0.45em 1em !important;
+	line-height: 1.4 !important;
+	float: none !important;
+}
+
+.woocommerce .wcve .wcve-code,
+.woocommerce-page .wcve .wcve-code {
+	width: 10.5em !important;
+	max-width: 10.5em !important;
+	margin: 0 !important;
+}

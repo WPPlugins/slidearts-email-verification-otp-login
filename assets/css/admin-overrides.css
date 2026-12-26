@@ -1,0 +1,226 @@
+/* WordPress-admin restyle over the settings layout. */
+
+body.settings_page_email-validation-otp-login .e-notice,
+body.settings_page_email-validation-otp-login #wpbody-content > .notice,
+body.settings_page_email-validation-otp-login #wpbody-content .notice,
+body.settings_page_email-validation-otp-login #wpbody-content > .updated,
+body.settings_page_email-validation-otp-login #wpbody-content > .error,
+body.settings_page_email-validation-otp-login #wpbody-content > .update-nag,
+body.settings_page_email-validation-otp-login #wpbody-content > .settings-error,
+body.settings_page_email-validation-otp-login #wpbody-content .woocommerce-layout__notice-list {
+	display: none !important;
+	visibility: hidden !important;
+	height: 0 !important;
+	margin: 0 !important;
+	padding: 0 !important;
+	border: 0 !important;
+	box-shadow: none !important;
+}
+
+body.settings_page_email-validation-otp-login #wpcontent {
+	padding-left: 0;
+}
+
+body.settings_page_email-validation-otp-login #wpbody-content {
+	padding-bottom: 24px;
+}
+
+.wrap.wcve-admin {
+	margin: 0;
+	padding: 0 0 24px;
+	max-width: none;
+	width: auto;
+	box-sizing: border-box;
+}
+
+.wcve-admin *,
+.wcve-admin *::before,
+.wcve-admin *::after {
+	box-sizing: border-box;
+}
+
+.wcve-admin .wcve-settings-form {
+	margin: 0;
+}
+
+.wcve-admin .wcve-page-head {
+	background: #fff;
+	border: 0;
+	margin: 0;
+	padding: 12px 20px;
+}
+
+.wcve-admin .wcve-page-head h1 {
+	margin: 0;
+	padding: 0;
+	font-size: 23px;
+	font-weight: 400;
+	line-height: 1.3;
+}
+
+.wcve-admin .wcve-tabs,
+.wcve-admin .wcve-card,
+.wcve-admin .side-card,
+.wcve-admin .stat,
+.wcve-admin .wcve-savebar,
+.wcve-admin .toast,
+.wcve-admin .mini-preview,
+.wcve-admin .wp-btn,
+.wcve-admin .wcve-tab,
+.wcve-admin .tab-icon,
+.wcve-admin .choice,
+.wcve-admin .segmented,
+.wcve-admin .form-toggle-icon,
+.wcve-admin .note,
+.wcve-admin .test-strip,
+.wcve-admin .log-toolbar,
+.wcve-admin .log-table-wrap,
+.wcve-admin .input-text,
+.wcve-admin .select,
+.wcve-admin .number-input,
+.wcve-admin .textarea,
+.wcve-admin .mini-input,
+.wcve-admin input[type="color"] {
+	border-radius: 0;
+}
+
+.wcve-admin .status-pill,
+.wcve-admin .choice-badge,
+.wcve-admin .badge,
+.wcve-admin .badge-soft,
+.wcve-admin .version {
+	border-radius: 0;
+}
+
+.wcve-admin .choice:has(input:checked) {
+	border-color: #2271b1;
+	background: #f0f6fc;
+	box-shadow: none;
+}
+
+.wcve-admin .test-status.is-error {
+	color: #b32d2e;
+	font-weight: 600;
+}
+
+.check {
+	display: flex;
+	align-items: flex-start;
+	gap: 8px;
+	color: #1d2327;
+	font-size: 13px;
+	line-height: 1.5;
+	cursor: pointer;
+}
+
+.check input {
+	flex: 0 0 auto;
+	width: 1rem;
+	height: 1rem;
+	margin: 3px 0 0;
+}
+
+.check + .check {
+	margin-top: 8px;
+}
+
+.check strong {
+	color: #1d2327;
+	font-weight: 600;
+}
+
+.wcve-advanced {
+	margin-top: 15px;
+	border-top: 1px solid #c3c4c7;
+}
+
+.wcve-admin > .wcve-advanced {
+	margin: 0 0 15px;
+	border: 1px solid #c3c4c7;
+	border-radius: 0;
+	background: #fff;
+}
+
+.wcve-advanced summary {
+	padding: 12px 0;
+	color: #2271b1;
+	font-size: 13px;
+	font-weight: 600;
+	cursor: pointer;
+	list-style: none;
+}
+
+.wcve-admin > .wcve-advanced summary {
+	padding: 12px 16px;
+}
+
+.wcve-advanced summary::-webkit-details-marker {
+	display: none;
+}
+
+.wcve-advanced summary::before {
+	content: "+";
+	display: inline-block;
+	width: 14px;
+	font-weight: 700;
+}
+
+.wcve-advanced[open] summary::before {
+	content: "−";
+}
+
+.wcve-advanced .wcve-card {
+	margin-bottom: 15px;
+}
+
+.provider-panel {
+	margin-top: 14px;
+}
+
+.mini-preview .wcve {
+	max-width: none;
+}
+
+.mini-preview .wcve .button {
+	min-height: 32px;
+	padding: 6px 11px;
+	border-color: var(--wcve-link, #2271b1);
+	border-radius: var(--wcve-radius, 5px);
+	background: var(--wcve-link, #2271b1);
+	color: #fff;
+	font-size: 13px;
+}
+
+.mini-preview .wcve .button:hover {
+	filter: brightness(0.92);
+}
+
+.mini-preview .wcve-notice-inline {
+	padding: 7px 9px;
+	font-size: 13px;
+}
+
+.mini-preview .wcve-resend-wait {
+	color: #646970;
+}
+
+.side-card-reset .button {
+	margin-top: 10px;
+}
+
+.log-retention-custom[hidden],
+.wcve-field[hidden] {
+	display: none !important;
+}
+
+@media screen and (max-width: 782px) {
+	.wrap.wcve-admin {
+		margin: 0;
+	}
+
+	.wcve-layout {
+		margin-left: 12px;
+		margin-right: 12px;
+		width: auto;
+	}
+}
